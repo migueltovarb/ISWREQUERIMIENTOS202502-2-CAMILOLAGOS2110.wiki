@@ -1,0 +1,1 @@
+Hola, mi nombre es Camilo Lagos y estudio en la universidad Cooperativa de Colombia en primer semestre, hice un traslado desde Medellín, así que ya debería estar en tercer semestre, vivo en la ciudad de Pasto y soy de Túquerres.
