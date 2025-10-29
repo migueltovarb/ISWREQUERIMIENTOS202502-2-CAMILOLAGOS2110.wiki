@@ -12,9 +12,9 @@ Este documento describe los requisitos del sistema de reservas de hotel “Hotel
 * Los requisitos no funcionales se identifican con el prefijo RQNF_###.
 
 * El uso de palabras clave sigue esta semántica:
-*  Debe: requisito obligatorio.
-*  Debería: requisito recomendado, pero no esencial.
-*  Puede: requisito opcional.
+* > Debe: requisito obligatorio.
+* > Debería: requisito recomendado, pero no esencial.
+* > Puede: requisito opcional.
 
 ## 1.3 Audiencia Prevista y Sugerencias de Lectura
 
