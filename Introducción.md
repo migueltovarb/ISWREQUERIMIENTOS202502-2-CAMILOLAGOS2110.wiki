@@ -88,3 +88,7 @@ El HotelEase permitirá a los clientes buscar habitaciones disponibles, realizar
 ### 9. Operación y Conectividad
 
 * RQ_028: El sistema debe funcionar principalmente en línea, pero contar con un modo offline básico para registrar ingresos y salidas en caso de pérdida de conexión.
+
+## 1.5 References
+* IEEE 830-1998 SRS Standard
+* Manual de operaciones del hotel (versión interna)
