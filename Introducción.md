@@ -13,7 +13,7 @@ Este documento describe los requisitos del sistema de reservas de hotel “Hotel
 
 * El uso de palabras clave sigue esta semántica:
 
-> * Debe: requisito obligatorio.
+**  Debe: requisito obligatorio.
 
 > * Debería: requisito recomendado, pero no esencial.
 
