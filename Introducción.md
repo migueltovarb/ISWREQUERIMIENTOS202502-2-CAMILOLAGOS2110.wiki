@@ -1,23 +1,23 @@
-#1. Introducción
-##1.1 Propósito
+# 1. Introducción
+## 1.1 Propósito
 
 Este documento describe los requisitos del sistema de reservas de hotel “Hotel Booking System”, versión 1.0. Su propósito es definir de manera detallada las funcionalidades, restricciones y características del sistema, cuyo objetivo principal es permitir a los usuarios realizar reservas de habitaciones en línea, gestionar la disponibilidad y optimizar los procesos administrativos del personal del hotel. Este SRS cubre todos los aspectos del sistema a desarrollar.
 
-##1.2 Convenciones del Documento
+## 1.2 Convenciones del Documento
 
-*El presente documento adopta las siguientes convenciones:
+* El presente documento adopta las siguientes convenciones:
 
-*Los requisitos funcionales se identifican con el prefijo RQ_###.
+* Los requisitos funcionales se identifican con el prefijo RQ_###.
 
-*Los requisitos no funcionales se identifican con el prefijo RQNF_###.
+* Los requisitos no funcionales se identifican con el prefijo RQNF_###.
 
-*El uso de palabras clave sigue esta semántica:
+* El uso de palabras clave sigue esta semántica:
 
-> *Debe: requisito obligatorio.
+> * Debe: requisito obligatorio.
 
-> *Debería: requisito recomendado, pero no esencial.
+> * Debería: requisito recomendado, pero no esencial.
 
-> *Puede: requisito opcional.
+> * Puede: requisito opcional.
 
 ##1.3 Audiencia Prevista y Sugerencias de Lectura
 
