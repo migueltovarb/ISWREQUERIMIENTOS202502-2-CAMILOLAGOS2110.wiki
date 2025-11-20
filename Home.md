@@ -1,1 +1,1 @@
-Welcome to the ISWREQUERIMIENTOS202502-2-CAMILOLAGOS2110 wiki!
+HotelEase – Sistema de Reservas de Hotel
