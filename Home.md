@@ -1,6 +1,5 @@
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/cccd6ce6-9614-4c16-be72-57592bafe202" alt="Logo HotelEase" width="40" style="margin-right: 10px; vertical-align: middle;" />
-  <span style="font-size: 2.2em; font-weight: bold;">HotelEase</span>
-</p>
+<div style="display: flex; align-items: center; justify-content: flex-start;">
+  <h1>HotelEase – Sistema de Reservas de Hotel</h1>
+  <img src="https://github.com/user-attachments/assets/cccd6ce6-9614-4c16-be72-57592bafe202" alt="Logo HotelEase" width="50" style="margin-left: 20px;" />
+</div>
 <hr>
-
