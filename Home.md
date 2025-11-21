@@ -4,7 +4,7 @@
 <hr>
 
 
-<p**HotelEase** es una herramienta esencial diseñada para la industria hotelera, creada para facilitar la administración y gestión eficiente de reservas. Nuestro propósito principal es que los clientes puedan **consultar habitaciones disponibles y realizar sus reservas de manera sencilla e intuitiva**, mientras que el personal del hotel obtiene una plataforma organizada para manejar la información diaria y operativa.p>
+<p>**HotelEase** es una herramienta esencial diseñada para la industria hotelera, creada para facilitar la administración y gestión eficiente de reservas. Nuestro propósito principal es que los clientes puedan **consultar habitaciones disponibles y realizar sus reservas de manera sencilla e intuitiva**, mientras que el personal del hotel obtiene una plataforma organizada para manejar la información diaria y operativa.<p>
 
 
 ## Funcionalidades Clave
