@@ -15,4 +15,4 @@
 
 ## Alcance y Desarrollo Futuro
 
-El sistema está diseñado para ser accesible desde cualquier **navegador o dispositivo móvil**. Aunque actualmente funciona de manera independiente para brindar una experiencia clara a clientes y personal, **HotelEase** está pensado para una futura integración con otros sistemas internos del hotel, como facturación, gestión de inventarios y comunicación interna.
+El sistema está diseñado para ser accesible desde cualquier **navegador o dispositivo móvil**.**HotelEase** está pensado para una futura integración con otros sistemas internos del hotel, como facturación, gestión de inventarios y comunicación interna.
